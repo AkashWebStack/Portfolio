@@ -1,0 +1,453 @@
+{
+  "meta": {
+    "title": "Akash S — Frontend Developer · React.js",
+    "description": "Frontend Developer with 2.5+ years of experience building responsive, high-performance web applications using React.js, JavaScript (ES6+), React Hooks, Redux, and Tailwind CSS."
+  },
+  "profile": {
+    "name": "Akash S",
+    "role": "Frontend Developer · React.js",
+    "rolePrefix": "Frontend Developer",
+    "experience": "2.5+ years",
+    "location": "Avinashi, Tirupur, Tamil Nadu",
+    "phone": "7339256732",
+    "email": "akashakii17s@gmail.com",
+    "linkedinLabel": "linkedin.com/in/akashaki17s",
+    "linkedinUrl": "https://www.linkedin.com/in/akashaki17s",
+    "headlineSummary": "Engineering responsive, high-performance React.js interfaces for enterprise CAFM & CMMS software — backed by hands-on Node.js and MySQL exposure, reusable component systems, Axios REST workflows, and 25% faster loads.",
+    "fullProfile": "Frontend Developer with 2.5+ years of experience (including internship) architecting responsive, high-performance web applications with React.js, JavaScript (ES6+), React Hooks, Redux, and Tailwind CSS. Proven track record designing reusable component libraries, integrating REST APIs via Axios, optimizing runtime performance through code splitting and lazy loading, and working with Node.js and MySQL exposure in Agile GitLab teams.",
+    "phoneCountryCode": "+91",
+    "resumeDownloadName": "Akash_S_Resume.pdf",
+    "resumePath": "assets/Resume.pdf"
+  },
+  "heroRoleLoop": [
+    "React.js",
+    "JavaScript (ES6+)",
+    "Redux",
+    "Tailwind CSS",
+    "Node.js",
+    "MySQL"
+  ],
+  "nav": {
+    "aria": "Primary",
+    "resumeLabel": "Resume",
+    "items": [
+      {
+        "id": "Home",
+        "label": "Overview"
+      },
+      {
+        "id": "Skills",
+        "label": "Skills"
+      },
+      {
+        "id": "Experience",
+        "label": "Experience"
+      },
+      {
+        "id": "Credentials",
+        "label": "Credentials"
+      },
+      {
+        "id": "Contact",
+        "label": "Contact"
+      }
+    ]
+  },
+  "hero": {
+    "experienceSuffix": " experience",
+    "separator": "·",
+    "cursor": "|",
+    "downloadResume": "Download Resume",
+    "contactMe": "Contact Me",
+    "themeToLightAria": "Switch to light theme",
+    "themeToDarkAria": "Switch to dark theme",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode"
+  },
+  "impactMetrics": [
+    {
+      "value": "40%",
+      "label": "Code Reusability Gain",
+      "detail": "Modular React.js architecture for CAFM & CMMS software"
+    },
+    {
+      "value": "20+",
+      "label": "Reusable Components",
+      "detail": "Accelerated new feature delivery by 30% across modules"
+    },
+    {
+      "value": "25%",
+      "label": "Faster Initial Load",
+      "detail": "Route-level code splitting, lazy loading, and bundle tuning"
+    },
+    {
+      "value": "50+",
+      "label": "UI Issues Resolved",
+      "detail": "Appreciation Award recipient at Nanosoft Solutions"
+    }
+  ],
+  "skills": {
+    "title": "Engineering Architecture",
+    "subtitle": "Every skill is a gene in the developer genome — spanning React.js component systems, Redux state management, Axios REST integration, bundle optimization, and Node.js / MySQL exposure.",
+    "blueprint": "Blueprint",
+    "matrix": "Full Matrix",
+    "viewAria": "Switch skills view mode",
+    "tablistAria": "Technical skill domains",
+    "genesSuffix": " genes",
+    "expressedGenes": "Expressed Genes · Production Stack",
+    "groups": [
+      {
+        "id": "core",
+        "index": "01",
+        "category": "Core Frontend",
+        "accent": "#34d399",
+        "engineeringFocus": "Component-driven UI engineering and predictable state flow.",
+        "productionNote": "Architected modular React.js applications using Hooks and Redux, achieving 40% higher code reusability and 30% faster feature turnaround.",
+        "items": [
+          "React.js",
+          "React Hooks",
+          "Redux",
+          "JavaScript (ES6+)",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "id": "styling",
+        "index": "02",
+        "category": "Styling & UI",
+        "accent": "#e5b657",
+        "engineeringFocus": "Responsive design systems and cross-browser accessibility.",
+        "productionNote": "Delivered adaptive layouts across desktop, tablet, and mobile viewports using Tailwind CSS, Material UI, Bootstrap, and semantic UI standards.",
+        "items": [
+          "Tailwind CSS",
+          "Bootstrap",
+          "Material UI",
+          "Responsive Design",
+          "Cross-browser Compatibility"
+        ]
+      },
+      {
+        "id": "integration",
+        "index": "03",
+        "category": "API & Data Integration",
+        "accent": "#34d399",
+        "engineeringFocus": "Reliable client-server synchronization and dataset querying.",
+        "productionNote": "Integrated REST APIs with Axios, resilient error handling, payload validation, and multi-criteria search, filter, sort, and export flows.",
+        "items": [
+          "REST APIs",
+          "Axios",
+          "API Integration",
+          "Data Validation"
+        ]
+      },
+      {
+        "id": "backend",
+        "index": "04",
+        "category": "Backend & Database Exposure",
+        "accent": "#e5b657",
+        "engineeringFocus": "Practical exposure to server-side JavaScript and relational data.",
+        "productionNote": "Working exposure to Node.js backend workflows and MySQL relational databases from full-stack training and end-to-end API coordination.",
+        "items": [
+          "Node.js (Exposure)",
+          "MySQL (Exposure)",
+          "REST Payload Alignment",
+          "Relational Data Concepts"
+        ]
+      },
+      {
+        "id": "performance",
+        "index": "05",
+        "category": "Performance",
+        "accent": "#34d399",
+        "engineeringFocus": "Runtime profiling, lazy routes, and bundle footprint reduction.",
+        "productionNote": "Reduced initial load time by 25% via route-level code splitting, lazy loading, bundle optimization, and Chrome DevTools profiling.",
+        "items": [
+          "Code Splitting",
+          "Lazy Loading",
+          "Bundle Size Optimization",
+          "Chrome DevTools"
+        ]
+      },
+      {
+        "id": "tools",
+        "index": "06",
+        "category": "Tools & Workflow",
+        "accent": "#e5b657",
+        "engineeringFocus": "Collaborative version control, builds, and Agile delivery.",
+        "productionNote": "Managed branching strategies, peer code reviews, and continuous team delivery using Git, GitHub, GitLab, Webpack, npm, and Netlify.",
+        "items": [
+          "Git",
+          "GitHub",
+          "GitLab",
+          "Webpack",
+          "npm",
+          "VS Code",
+          "Netlify",
+          "Agile / Scrum",
+          "Code Reviews"
+        ]
+      },
+      {
+        "id": "marketing",
+        "index": "07",
+        "category": "Digital Marketing",
+        "accent": "#34d399",
+        "engineeringFocus": "Search-friendly semantics and technical discoverability.",
+        "productionNote": "Pairs clean semantic HTML5 document structure and fast Core Web Vitals with SEO fundamentals.",
+        "items": [
+          "SEO Fundamentals",
+          "Basic Digital Marketing"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "2.5+ years delivering modular React.js applications, reusable UI libraries, and measurable runtime gains.",
+    "tablistAria": "Select work experience role",
+    "recognition": "Recognition",
+    "recognitionNote": "Honored at Nanosoft Solutions for UI quality, 50+ resolved bugs, and team engineering delivery.",
+    "filters": [
+      "All",
+      "Architecture",
+      "Performance",
+      "API & Data"
+    ],
+    "filterAria": "Filter role deliverables by engineering discipline",
+    "showingPrefix": "Showing ",
+    "showingSuffix": " deliverables",
+    "items": [
+      {
+        "id": "nanosoft",
+        "index": "01",
+        "role": "Frontend Developer",
+        "company": "Nanosoft Solutions",
+        "period": "June 2024 – Present",
+        "projectsDomain": "CAFM & CMMS Software",
+        "badge": "Appreciation Award Recipient",
+        "summary": "Engineering production React.js interfaces for enterprise CAFM (Computer-Aided Facility Management) & CMMS (Computerized Maintenance Management System) software — focusing on modular UI libraries, Axios API reliability, and bundle performance.",
+        "outcomes": [
+          {
+            "metric": "CAFM & CMMS",
+            "discipline": "Architecture",
+            "text": "Engineered scalable frontend modules for CAFM and CMMS software, covering facility operations, asset tracking, and maintenance workflows."
+          },
+          {
+            "metric": "40%",
+            "discipline": "Architecture",
+            "text": "Built and maintained scalable React.js applications with a modular component structure, improving code reusability by 40%."
+          },
+          {
+            "metric": "20+",
+            "discipline": "Architecture",
+            "text": "Designed 20+ reusable React components following best practices, reducing development time for new features by 30%."
+          },
+          {
+            "metric": "25%",
+            "discipline": "Performance",
+            "text": "Reduced initial load time by 25% through code splitting, lazy loading and bundle size reduction."
+          },
+          {
+            "metric": "50+",
+            "discipline": "Performance",
+            "text": "Resolved 50+ UI bugs and usability issues, improving code quality and user satisfaction."
+          },
+          {
+            "discipline": "API & Data",
+            "text": "Integrated REST APIs using Axios with error handling and data validation, improving data-fetching reliability."
+          },
+          {
+            "discipline": "Architecture",
+            "text": "Delivered fully responsive interfaces across desktop, tablet and mobile using Tailwind CSS and media queries."
+          },
+          {
+            "discipline": "Architecture",
+            "text": "Managed version control, branching and collaborative development using Git and GitLab in an Agile team."
+          },
+          {
+            "discipline": "Performance",
+            "text": "Received an Appreciation Award in recognition of outstanding performance and contributions to the team."
+          }
+        ]
+      },
+      {
+        "id": "emed-hub",
+        "index": "02",
+        "role": "Frontend Developer Intern",
+        "company": "Emed Hub",
+        "period": "Feb 2024 – May 2024",
+        "summary": "Built responsive, mobile-first React.js views with component-based architecture, high-volume dataset query tooling, and accessibility standards.",
+        "outcomes": [
+          {
+            "discipline": "Architecture",
+            "text": "Developed responsive, mobile-first web interfaces using React.js and JavaScript."
+          },
+          {
+            "discipline": "API & Data",
+            "text": "Built reusable UI components following component-based architecture and integrated REST APIs for dynamic data rendering."
+          },
+          {
+            "discipline": "API & Data",
+            "text": "Implemented search, filtering, sorting and export features that let users query large datasets efficiently."
+          },
+          {
+            "discipline": "Performance",
+            "text": "Applied accessibility standards and responsive design patterns to improve usability across devices."
+          },
+          {
+            "discipline": "Performance",
+            "text": "Fixed frontend bugs based on QA feedback and collaborated with senior developers to ship production-ready features."
+          }
+        ]
+      }
+    ]
+  },
+  "credentials": {
+    "title": "Credentials & Dossier",
+    "subtitle": "Academic degrees, industry certifications, and full resume document.",
+    "educationLabel": "01. Education",
+    "certificationsLabel": "02. Certifications",
+    "cvLabel": "03. Curriculum Vitae",
+    "resumeSuffix": " — Resume",
+    "downloadPdf": "Download PDF",
+    "inspectResume": "Inspect Resume Inline",
+    "education": [
+      {
+        "degree": "Master of Computer Applications (MCA)",
+        "institution": "Bharathiar University, Coimbatore",
+        "period": "2025 – Present",
+        "focus": "Advanced software architecture, database systems, and web engineering."
+      },
+      {
+        "degree": "B.Com (Accounting & Finance)",
+        "institution": "Kathir College of Arts and Science",
+        "period": "2020 – 2023",
+        "focus": "Analytical foundations, structured reporting, and quantitative systems."
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Full Stack Development Certification and Internship",
+        "issuer": "Ether Infotech",
+        "scope": "Frontend architecture, Node.js & MySQL exposure, and REST integration."
+      },
+      {
+        "title": "Digital Marketing Certification",
+        "issuer": "Ether Infotech",
+        "scope": "Search optimization fundamentals and web analytics."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Open to Frontend Developer and React.js engineering opportunities. Connect directly through any channel below or leave a message.",
+    "emailLabel": "Email",
+    "copy": "Copy",
+    "copied": "Copied",
+    "phoneLabel": "Phone",
+    "linkedinLabel": "LinkedIn",
+    "locationLabel": "Location",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailFieldLabel": "Email",
+    "emailPlaceholder": "you@company.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell me about the Frontend Developer role or project...",
+    "errorEmpty": "Please fill out your name, email, and message.",
+    "errorEmail": "Please enter a valid email address.",
+    "send": "Send Message",
+    "successTag": "Message received",
+    "successTitle": "Thanks for reaching out",
+    "successText": "Your note has been recorded. Akash will follow up via email shortly.",
+    "sendAnother": "Send Another Message"
+  },
+  "footer": {
+    "links": [
+      {
+        "id": "Home",
+        "label": "Overview"
+      },
+      {
+        "id": "Skills",
+        "label": "Skills"
+      },
+      {
+        "id": "Experience",
+        "label": "Experience"
+      },
+      {
+        "id": "Contact",
+        "label": "Contact"
+      }
+    ]
+  },
+  "modal": {
+    "titleSuffix": " — Resume Preview",
+    "formatAria": "Resume preview format",
+    "document": "Document",
+    "pdfEmbed": "PDF Embed",
+    "downloadPdf": "Download PDF",
+    "closeAria": "Close resume preview",
+    "fallbackText": "Inline PDF plugin preview is restricted in this browser frame.",
+    "switchToDocument": "Switch to Document View",
+    "profile": "Profile",
+    "technicalSkills": "Technical Skills",
+    "experience": "Experience",
+    "education": "Education",
+    "certification": "Certification"
+  },
+  "dna": {
+    "ariaLabel": "Slowly spinning gold and emerald DNA double helix with ascending stack nodes",
+    "nodes": [
+      {
+        "id": "react",
+        "name": "React.js",
+        "layer": "UI Architecture",
+        "basePair": "A — T",
+        "accent": "#34d399",
+        "summary": "Modular React.js applications, custom Hooks, and 20+ reusable components improving code reusability by 40%."
+      },
+      {
+        "id": "javascript",
+        "name": "JavaScript",
+        "layer": "ES6+ Core",
+        "basePair": "G ≡ C",
+        "accent": "#e5b657",
+        "summary": "Clean ES6+ application logic powering search, filtering, sorting, and export workflows over large datasets."
+      },
+      {
+        "id": "redux",
+        "name": "Redux",
+        "layer": "State Management",
+        "basePair": "T — A",
+        "accent": "#34d399",
+        "summary": "Predictable centralized state flows supporting complex multi-view CAFM & CMMS operational interfaces."
+      },
+      {
+        "id": "tailwind",
+        "name": "Tailwind CSS",
+        "layer": "Styling & UI",
+        "basePair": "C ≡ G",
+        "accent": "#e5b657",
+        "summary": "Responsive desktop, tablet, and mobile interfaces paired with Material UI, Bootstrap, and accessibility standards."
+      },
+      {
+        "id": "nodejs",
+        "name": "Node.js",
+        "layer": "Backend Exposure",
+        "basePair": "A — T",
+        "accent": "#34d399",
+        "summary": "Hands-on Node.js exposure building REST endpoints and aligning API payloads with React.js and Axios on the frontend."
+      },
+      {
+        "id": "mysql",
+        "name": "MySQL",
+        "layer": "Relational Data",
+        "basePair": "G ≡ C",
+        "accent": "#e5b657",
+        "summary": "Working knowledge of MySQL schemas, queries, and relational data flows that power search, filter, and export features."
+      }
+    ]
+  }
+}
