@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { isDarkTheme, prefersReducedMotion, rand } from 'utils';
+import { animate, isDarkTheme, isLite, prefersReducedMotion, rand } from 'utils';
 
 const PAL = {
   dark: { gold: '229,182,87', emerald: '52,211,153' },
@@ -23,13 +23,12 @@ export default function HelixBubbles() {
     const reduced = prefersReducedMotion();
     let w = 0;
     let h = 0;
-    let raf = 0;
     let last = performance.now();
     const bubbles = [];
     for (let i = 0; i < 16; i += 1) bubbles.push(make(true));
 
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = Math.min(window.devicePixelRatio || 1, isLite() ? 1.5 : 2);
       w = parent.clientWidth;
       h = parent.clientHeight;
       canvas.width = w * dpr;
@@ -69,18 +68,18 @@ export default function HelixBubbles() {
         if (bubbles[i].p >= 1) bubbles[i] = make(false);
         draw(bubbles[i]);
       }
-      if (!reduced) raf = requestAnimationFrame(frame);
     };
 
     resize();
-    raf = requestAnimationFrame(frame);
+    frame(performance.now());
+    const stop = reduced ? () => {} : animate(parent, frame);
     const ro = new ResizeObserver(() => {
       resize();
       if (reduced) frame(performance.now());
     });
     ro.observe(parent);
     return () => {
-      cancelAnimationFrame(raf);
+      stop();
       ro.disconnect();
     };
   }, []);

@@ -8,6 +8,22 @@ export default function Navbar() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [ind, setInd] = useState({ left: 0, width: 0, ready: false });
   const linkRefs = useRef([]);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    const close = () => setOpen(false);
+    const onKey = (e) => { if (e.key === 'Escape') close(); };
+    const wide = window.matchMedia('(min-width: 768px)');
+    document.documentElement.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    wide.addEventListener('change', close);
+    return () => {
+      document.documentElement.style.overflow = '';
+      window.removeEventListener('keydown', onKey);
+      wide.removeEventListener('change', close);
+    };
+  }, [open]);
 
   const update = useCallback((idx) => {
     const el = linkRefs.current[idx];
@@ -58,8 +74,21 @@ export default function Navbar() {
   }
 
   return (
+    <>
     <header className="header">
       <div className="header-inner">
+        <button
+          type="button"
+          className="menu-btn"
+          aria-label="Open menu"
+          aria-expanded={open}
+          aria-controls="sidebar"
+          onClick={() => setOpen(true)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
         <a href="#Home" className="brand" onClick={() => setActiveIdx(0)}>
           {data.profile.name}
         </a>
@@ -79,5 +108,30 @@ export default function Navbar() {
         </div>
       </div>
     </header>
+    <div className={`side-shade${open ? ' open' : ''}`} onClick={() => setOpen(false)} aria-hidden="true" />
+    <aside id="sidebar" className={`sidebar${open ? ' open' : ''}`}>
+      <div className="side-top">
+        <span className="brand">{data.profile.name}</span>
+        <button type="button" className="side-close" aria-label="Close menu" onClick={() => setOpen(false)}>
+          &times;
+        </button>
+      </div>
+      <nav aria-label={data.nav.aria}>
+        {ITEMS.map((item, i) => (
+          <a
+            key={item.id}
+            href={`#${item.id}`}
+            className={`side-link${activeIdx === i ? ' active' : ''}`}
+            onClick={() => {
+              setActiveIdx(i);
+              setOpen(false);
+            }}
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </aside>
+    </>
   );
 }

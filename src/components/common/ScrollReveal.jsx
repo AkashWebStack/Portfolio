@@ -15,7 +15,10 @@ export default function ScrollReveal({ children, delayMs = 0 }) {
     const observer = new IntersectionObserver(
       (entries) => {
         for (let i = 0; i < entries.length; i += 1) {
-          setShown(entries[i].isIntersecting);
+          if (entries[i].isIntersecting) {
+            setShown(true);
+            observer.disconnect();
+          }
         }
       },
       { threshold: 0.02, rootMargin: '0px 0px -24px 0px' }

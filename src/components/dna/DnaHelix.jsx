@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import data from 'data';
 import Sep from 'components/common/Sep';
 import HelixBubbles from 'components/dna/HelixBubbles';
-import { accentClass, prefersReducedMotion, smoothStep } from 'utils';
+import { accentClass, animate, prefersReducedMotion, smoothStep } from 'utils';
 
 const NODES = data.dna.nodes;
 const SVG_W = 500;
@@ -72,7 +72,6 @@ export default function DnaHelix() {
     let ascend = 0;
     let lastTime = performance.now();
     let lastCenter = NODES[0].id;
-    let raf = 0;
 
     const tick = (now) => {
       const dt = Math.min((now - lastTime) / 1000, 0.05);
@@ -154,11 +153,10 @@ export default function DnaHelix() {
         lastCenter = closestId;
         setSelectedId(closestId);
       }
-      if (!reduced) raf = requestAnimationFrame(tick);
     };
 
     tick(performance.now());
-    return () => cancelAnimationFrame(raf);
+    return reduced ? undefined : animate(svg, tick);
   }, []);
 
   const activeId = hoveredId !== null ? hoveredId : selectedId;

@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { isDarkTheme, prefersReducedMotion, rand } from 'utils';
+import { animate, isDarkTheme, isLite, prefersReducedMotion, rand } from 'utils';
 
 const PAL = {
   dark: { gold: '229,182,87', emerald: '52,211,153', white: '250,247,240' },
@@ -26,10 +26,9 @@ export default function StarBackdrop() {
     if (!canvas) return undefined;
     const ctx = canvas.getContext('2d');
     const reduced = prefersReducedMotion();
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const dpr = Math.min(window.devicePixelRatio || 1, isLite() ? 1.5 : 2);
     let w = 0;
     let h = 0;
-    let raf = 0;
     let last = performance.now();
     let sy = window.scrollY;
     let stars = [];
@@ -38,7 +37,7 @@ export default function StarBackdrop() {
 
     const build = () => {
       const area = (w * h) / (1360 * 900);
-      const n = Math.round(Math.min(190, Math.max(70, 150 * area)));
+      const n = Math.round(Math.min(190, Math.max(isLite() ? 45 : 70, 150 * area)));
       const m = Math.round(Math.min(22, Math.max(8, 16 * area)));
       stars = [];
       pairs = [];
@@ -64,6 +63,7 @@ export default function StarBackdrop() {
     };
 
     const resize = () => {
+      const widthChanged = w !== window.innerWidth;
       w = window.innerWidth;
       h = window.innerHeight;
       canvas.width = w * dpr;
@@ -71,7 +71,7 @@ export default function StarBackdrop() {
       canvas.style.width = `${w}px`;
       canvas.style.height = `${h}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      build();
+      if (widthChanged) build();
     };
 
     const frame = (now) => {
@@ -129,7 +129,6 @@ export default function StarBackdrop() {
           ctx.beginPath(); ctx.arc(cx + dx * side, cy + dy * side, 1.15, 0, TAU); ctx.fill();
         }
       }
-      if (!reduced) raf = requestAnimationFrame(frame);
     };
 
     const once = () => { if (reduced) frame(performance.now()); };
@@ -141,12 +140,13 @@ export default function StarBackdrop() {
     const onResize = () => { resize(); once(); };
 
     resize();
-    raf = requestAnimationFrame(frame);
+    frame(performance.now());
+    const stop = reduced ? () => {} : animate(canvas, frame);
     window.addEventListener('resize', onResize);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('mousemove', onMove, { passive: true });
     return () => {
-      cancelAnimationFrame(raf);
+      stop();
       window.removeEventListener('resize', onResize);
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('mousemove', onMove);
